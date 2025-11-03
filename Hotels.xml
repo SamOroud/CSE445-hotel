@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hotels>
+  <Hotel Rating="4.5">
+    <Name>The Westin Downtown</Name>
+    <Phone>+1-602-555-0100</Phone>
+    <Phone>+1-602-555-0199</Phone>
+    	<Address>
+      		<Number>333</Number>
+      		<Street>Central Ave</Street>
+     		<City>Phoenix</City>
+   		<State>AZ</State>
+      		<Zip>85004</Zip>
+      		<NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.0">
+    	<Name>Desert Vista Inn</Name>
+   	 <Phone>+1-480-555-0110</Phone>
+    		<Address>
+     		 <Number>1200</Number>
+     		 <Street>Sunrise Blvd</Street>
+      		 <City>Tempe</City>
+      		 <State>AZ</State>
+     		 <Zip>85281</Zip>
+     		 <NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+   	 <Name>Grand Cactus Hotel</Name>
+   	 <Phone>+1-520-555-0111</Phone>
+   	 <Phone>+1-520-555-0222</Phone>
+    		<Address>
+     		 <Number>75</Number>
+     		 <Street>Saguaro Way</Street>
+     		 <City>Tucson</City>
+     		 <State>AZ</State>
+     		 <Zip>85719</Zip>
+     		 <NearestAirport>TUS</NearestAirport>
+    </Address>
+  </Hotel>
+
+  	<Hotel Rating="5.0">
+        <Name>Sonoran Suites</Name>
+    	<Phone>+1-928-555-0180</Phone>
+    <Address>
+        <Number>940</Number>
+        <Street>Desert Sky Rd</Street>
+        <City>Scottsdale</City>
+        <State>AZ</State>
+        <Zip>85250</Zip>
+        <NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    	<Name>Copper State Lodge</Name>
+        <Phone>+1-928-555-0123</Phone>
+    <Address>
+      <Number>410</Number>
+      <Street>Old Town Dr</Street>
+      <City>Flagstaff</City>
+      <State>AZ</State>
+      <Zip>86001</Zip>
+      <NearestAirport>FLG</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="3.5">
+    <Name>Red Rock Inn</Name>
+    <Phone>+1-928-555-0404</Phone>
+    <Address>
+      <Number>210</Number>
+      <Street>Cathedral Vista</Street>
+      <City>Sedona</City>
+      <State>AZ</State>
+      <Zip>86336</Zip>
+      <NearestAirport>FLG</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Riverbend Hotel</Name>
+    <Phone>+1-928-555-0606</Phone>
+    <Address>
+      <Number>890</Number>
+      <Street>Colorado St</Street>
+      <City>Page</City>
+      <State>AZ</State>
+      <Zip>86040</Zip>
+      <NearestAirport>PGA</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.2">
+    <Name>Silver Spur Resort</Name>
+    <Phone>+1-520-555-0777</Phone>
+    <Address>
+      <Number>501</Number>
+      <Street>Old Ranch Rd</Street>
+      <City>Bisbee</City>
+      <State>AZ</State>
+      <Zip>85603</Zip>
+      <NearestAirport>TUS</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Ponderosa Hotel</Name>
+    <Phone>+1-928-555-0909</Phone>
+    <Address>
+      <Number>77</Number>
+      <Street>Pinecone Ave</Street>
+      <City>Payson</City>
+      <State>AZ</State>
+      <Zip>85541</Zip>
+      <NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel Rating="4.8">
+    <Name>Oasis at the Buttes</Name>
+    <Phone>+1-480-555-0202</Phone>
+    <Phone>+1-480-555-0203</Phone>
+    <Address>
+      <Number>2000</Number>
+      <Street>Buttes Dr</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85282</Zip>
+      <NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+</Hotels>

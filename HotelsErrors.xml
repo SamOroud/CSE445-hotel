@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hotel> <!-- error 1, root should be <Hotels> -->
+  <Hotel Rating="4.5">
+    <Name>The Westin Downtown</Name>
+    <Phone>+1-602-555-0100</Phone>
+    <Phone>+1-602-555-0199</Phone>
+    <Address>
+      <Number>333</Number>
+      <Street>Central Ave</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85004</Zip>
+      <NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <!-- error 2 -->
+  <Hotel>
+    <Name>Desert Vista Inn</Name>
+    <!-- error 3, no phone req -->
+    <Address>
+      <Number>1200</Number>
+      <Street>Sunrise Blvd</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+      <NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>Grand Cactus Hotel</Name>
+    <Phone>+1-520-555-0111</Phone>
+    <Phone>+1-520-555-0222</Phone>
+    <Address>
+      <Number>75</Number>
+      <Street>Saguaro Way</Street>
+      <City>Tucson</City>
+      <State>AZ</State>
+      <Zip>85719</Zip>
+      <!-- error 4, misspell attribute -->
+      <NearestAirport>TUS</NearestAirport>
+    </Adress>
+  </Hotel>
+
+  <Hotel>
+    <!-- error 5 duplicate elements -->
+    <Name>Sonoran Suites</Name>
+    <Name>Sonoran Suites (Duplicate)</Name>
+    <Phone>+1-928-555-0180</Phone>
+    <Address>
+      <Number>940</Number>
+      <Street>Desert Sky Rd</Street>
+      <City>Scottsdale</City>
+      <State>AZ</State>
+      <Zip>85250</Zip>
+      <NearestAirport>PHX</NearestAirport>
+    </Address>
+  </Hotel>
+</Hotel>
